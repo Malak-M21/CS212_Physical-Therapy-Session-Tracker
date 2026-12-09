@@ -87,4 +87,4 @@ On Windows (MinGW), run it with `Main.exe` instead of `./Main`.
 
 ## Acknowledgment
 
-[Write here, as agreed by the team, any external code, tutorials, or AI-assisted material that was used, according to university policy.]
+[This project was implemented by the team members. An AI assistant (Claude, by Anthropic) was used as a learning aid: it explained how to write the code, reviewed the files for consistency, helped fix compilation errors, and provided draft code and corrections that the team members re-typed, tested, and adapted. The team understands all submitted code.]

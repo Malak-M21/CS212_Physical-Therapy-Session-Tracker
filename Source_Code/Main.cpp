@@ -99,7 +99,7 @@ void patientsMenu() {
         cout << "2. Search Patient\n";
         cout << "3. Delete Patient\n";
         cout << "4. Display All Patients (sorted by ID)\n";
-        cout << "5.Display patients (preorder)\n";
+        cout << "5. Display patients (preorder)\n";
         cout << "6. Number of Patients\n";
         cout << "0. Back to Main Menu\n";
         choice = readInt("Enter your choice: ");

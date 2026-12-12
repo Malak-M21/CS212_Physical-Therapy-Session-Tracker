@@ -3,7 +3,7 @@
 
 **Course:** CS212 - Data Structures, Fall 2026-2027
 **University:** Misr University for Science & Technology (MUST), College of Information Technology
-**Registered Practical Section:** [crn: 7167]
+**Registered Practical Section:** [crn: 7166 / 7167]
 **Language:** C++ (console, menu-driven)
 
 ## Team Members

@@ -36,8 +36,8 @@ A console application that helps a physical therapy clinic manage patients, ther
 README.md
 Source_Code/    (.cpp and .h files)
 Report/         (project report, PDF or DOCX)
-Screenshots/    (labeled screenshots)
-Tests/          (test cases)
+Screenshots of test cases /    (labeled screenshots)
+
 ```
 
 ## How to Compile and Run

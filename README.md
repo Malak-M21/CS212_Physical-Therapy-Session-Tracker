@@ -37,6 +37,7 @@ README.md
 Source_Code/    (.cpp and .h files)
 Report/         (project report, PDF or DOCX)
 Screenshots of test cases /    (labeled screenshots)
+Tests cases / (labeled tests)
 
 ```
 
